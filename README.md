@@ -1,3 +1,8 @@
+<!-- flight-log-visuals:start -->
+<p align="center"><img src="docs/flight-log/flight-log-motion.gif" width="720" alt="Patient Management Assignment — Flight-Log project identity" /></p>
+<p align="center"><img src="docs/flight-log/flight-log-workflow.gif" width="720" alt="Documented workflow: Role login → Manage records → View aggregates" /></p>
+<!-- flight-log-visuals:end -->
+
 # Secure Patient Management System
 
 ## Project Overview
